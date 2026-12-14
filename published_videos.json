@@ -5438,5 +5438,21 @@
             },
             "recycled": true
         }
+    },
+    {
+        "video_name": "grok-video-f1809aa9-0f0c-4695-a58d-8164c1670f47.mp4",
+        "metadata": {
+            "title": "From Steel Skeleton to Concrete Heartbeat \u2014 A Bridge Megaproject Timelapse by Bridges Bountsy!",
+            "description": "Like if you love bridge construction! In this awe-inspiring time-lapse, watch steel beams rise, concrete foundations lock into place, and cranes orchestrate every move like a masterful symphony\u2014turning raw materials into an engineering marvel you can almost hear. This is the moment where math becomes motion and plans become something real: infrastructure built to last, step by step, weld by weld. Comment which bridge you want to see next! Share with an engineering fan! Follow Bridges Bountsy for more satisfying construction feats that celebrate the incredible minds behind every span. #bridge #engineering #construction #timelapse #infrastructure #architecture #civilengineering #steel #megaproject #satisfying",
+            "success_flags": {
+                "instagram_reel": true,
+                "instagram_story": true,
+                "facebook_reel": false,
+                "facebook_story": false,
+                "threads": false,
+                "youtube": false
+            },
+            "recycled": true
+        }
     }
 ]
